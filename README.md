@@ -24,8 +24,8 @@ Backend REST API for **Keya Salon**, a role-based salon appointment booking plat
 
 1. Clone this repository:
    ```bash
-   git clone <SERVER_REPOSITORY_URL>
-   cd salonbook-server
+   git clone https://github.com/tharimakeya-dev/keya-salon-backend.git
+   cd keya-salon-backend
    ```
 2. Install dependencies:
    ```bash
@@ -72,5 +72,5 @@ Backend REST API for **Keya Salon**, a role-based salon appointment booking plat
 
 - **Live Website:** https://keya-salon-frontend.vercel.app
 - **Live Server API:** https://keya-salon-backend.vercel.app
-- **Client Repository:** `<ADD_CLIENT_REPOSITORY_URL>`
-- **Server Repository:** `<ADD_SERVER_REPOSITORY_URL>`
+- **Client Repository:** https://github.com/tharimakeya-dev/keya-salon-frontend
+- **Server Repository:** https://github.com/tharimakeya-dev/keya-salon-backend
