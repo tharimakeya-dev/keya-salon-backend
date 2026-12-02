@@ -70,6 +70,7 @@ Backend REST API for **Keya Salon**, a role-based salon appointment booking plat
 
 ## Project Links
 
-- **Live Website:** `<ADD_LIVE_WEBSITE_URL>`
+- **Live Website:** https://keya-salon-frontend.vercel.app
+- **Live Server API:** https://keya-salon-backend.vercel.app
 - **Client Repository:** `<ADD_CLIENT_REPOSITORY_URL>`
 - **Server Repository:** `<ADD_SERVER_REPOSITORY_URL>`
